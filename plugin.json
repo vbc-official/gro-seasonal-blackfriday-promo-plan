@@ -1,0 +1,17 @@
+{
+  "name": "gro-seasonal-blackfriday-promo-plan",
+  "displayName": "End-to-End Peak Season and Black Friday Promotion Execution Plan (Kế hoạch thực thi khuyến mãi mùa cao điểm và Black Friday toàn diện)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-seasonal-blackfriday-promo-plan",
+  "homepage": "https://github.com/vbc-official",
+  "description": "End-to-End Peak Season and Black Friday Promotion Execution Plan | Kế hoạch thực thi khuyến mãi mùa cao điểm và Black Friday toàn diện - Điều phối chiến dịch mùa cao điểm và Black",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-seasonal-blackfriday-promo-plan (Kế hoạch thực thi khuyến mãi mùa cao điểm và Black Friday toàn diện) to my current task",
+    "Validate inputs and checklist for gro-seasonal-blackfriday-promo-plan"
+  ]
+}
